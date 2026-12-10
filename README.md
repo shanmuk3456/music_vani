@@ -114,9 +114,6 @@ These weights are licensed under **Creative Commons Attribution-NonCommercial-Sh
 
 ---
 
-## Documentation & Validation Status
+## License & Documentation
 
-- [VANI_PROGRESS.md](VANI_PROGRESS.md) — Verified build, test, and offline evaluation results.
-- [VANI_DECISIONS.md](VANI_DECISIONS.md) — Architecture, DSP parity, System A/B boundary, and calibration decisions.
-- [MODEL_LICENSES.md](MODEL_LICENSES.md) — Pretrained model attribution and license terms.
-- [REDMI_13C_VALIDATION_CHECKLIST.md](REDMI_13C_VALIDATION_CHECKLIST.md) — Real-device hardware validation checklist for Xiaomi Redmi 13C / HyperOS 2 (pending physical-device verification).
+- [MODEL_LICENSES.md](MODEL_LICENSES.md) — Pretrained model attribution and license terms (`CC BY-NC-SA 4.0`).
