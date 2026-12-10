@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="partial_results">
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.APPLICATION_DETAILS_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/vani/music/ui/navigation/VaniNavGraph.kt"
+                            line="536"
+                            column="37"
+                            startOffset="25676"
+                            endLine="539"
+                            endColumn="38"
+                            endOffset="25891"/>
+                    </map>
+                    <map id="android.settings.action.MANAGE_OVERLAY_PERMISSION (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/vani/music/ui/navigation/VaniNavGraph.kt"
+                            line="523"
+                            column="42"
+                            startOffset="24906"
+                            endLine="526"
+                            endColumn="30"
+                            endOffset="25094"/>
+                    </map>
+                    <map id="miui.intent.action.APP_PERM_EDITOR (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/vani/music/ui/navigation/VaniNavGraph.kt"
+                            line="530"
+                            column="46"
+                            startOffset="25275"
+                            endLine="530"
+                            endColumn="90"
+                            endOffset="25319"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.vani.music.MainActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.vani.music.playback.VaniPlaybackService"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="drawable[ic_launcher_background(U),ic_launcher_foreground(U),ic_launcher_monochrome(U),ic_vani_logo(U),art_calm_liquid_motion_artwork(U),art_electric_energy_capsule(U),art_energetic_liquid_motion_artwork(U),art_happy_liquid_motion_artwork(U),art_intense_liquid_motion_artwork(U),art_melancholic_liquid_motion_artwork(U),art_midnight_thoughts_capsule(U),art_nocturne_in_violet(U),art_quiet_mornings_capsule(U),art_romantic_liquid_motion_artwork(U),art_solar_drift(U),art_velvet_pulse(U)],font[space_grotesk_regular(R),space_grotesk_medium(R),space_grotesk_semibold(R),space_grotesk_bold(R),ubuntu_regular(R),ubuntu_medium(R),ubuntu_bold(R),space_mono_regular(R),space_mono_bold(R)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U)],style[Theme_VANI(U)];19^0^1^2,1a^0^1^2;;;"/>
+    </map>
+
+</incidents>

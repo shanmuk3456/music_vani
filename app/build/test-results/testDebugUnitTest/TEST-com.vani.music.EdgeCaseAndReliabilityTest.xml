@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vani.music.EdgeCaseAndReliabilityTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-09T20:00:36.061Z" hostname="SHANMUK" time="0.024">
+  <properties/>
+  <testcase name="recommendation scorer handles empty library and zero-norm embeddings" classname="com.vani.music.EdgeCaseAndReliabilityTest" time="0.008"/>
+  <testcase name="visualizer processor handles empty fft and waveform safely" classname="com.vani.music.EdgeCaseAndReliabilityTest" time="0.001"/>
+  <testcase name="empty or short audio buffers return empty patches without crashing" classname="com.vani.music.EdgeCaseAndReliabilityTest" time="0.007"/>
+  <testcase name="mood mapper handles zero probabilities without NaN" classname="com.vani.music.EdgeCaseAndReliabilityTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

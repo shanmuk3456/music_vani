@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_romantic_liquid_motion_artwork.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_romantic_liquid_motion_artwork.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_happy_liquid_motion_artwork.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_happy_liquid_motion_artwork.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable_ic_vani_logo.xml.flat",
+        "source": "com.vani.music.app-main-71:/drawable/ic_vani_logo.xml"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_space_grotesk_regular.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/space_grotesk_regular.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_midnight_thoughts_capsule.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_midnight_thoughts_capsule.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_solar_drift.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_solar_drift.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_space_grotesk_semibold.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/space_grotesk_semibold.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_space_mono_bold.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/space_mono_bold.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.vani.music.app-main-71:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.vani.music.app-main-71:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_ubuntu_bold.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/ubuntu_bold.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_ubuntu_regular.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/ubuntu_regular.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_calm_liquid_motion_artwork.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_calm_liquid_motion_artwork.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_space_grotesk_bold.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/space_grotesk_bold.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_energetic_liquid_motion_artwork.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_energetic_liquid_motion_artwork.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_melancholic_liquid_motion_artwork.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_melancholic_liquid_motion_artwork.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.vani.music.app-main-71:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_space_mono_regular.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/space_mono_regular.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.vani.music.app-main-71:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_ubuntu_medium.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/ubuntu_medium.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_velvet_pulse.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_velvet_pulse.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_intense_liquid_motion_artwork.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_intense_liquid_motion_artwork.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_electric_energy_capsule.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_electric_energy_capsule.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.vani.music.app-main-71:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_nocturne_in_violet.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_nocturne_in_violet.jpg"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/font_space_grotesk_medium.ttf.flat",
+        "source": "com.vani.music.app-main-71:/font/space_grotesk_medium.ttf"
+    },
+    {
+        "merged": "com.vani.music.app-debug-69:/drawable-nodpi_art_quiet_mornings_capsule.jpg.flat",
+        "source": "com.vani.music.app-main-71:/drawable-nodpi/art_quiet_mornings_capsule.jpg"
+    }
+]

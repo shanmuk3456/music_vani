@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vani.music.DesignSystemTokensTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-09T20:00:35.982Z" hostname="SHANMUK" time="0.074">
+  <properties/>
+  <testcase name="navigation destinations cover all 10 Stitch screens" classname="com.vani.music.DesignSystemTokensTest" time="0.034"/>
+  <testcase name="obsidian dark surface is never pure black" classname="com.vani.music.DesignSystemTokensTest" time="0.038"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

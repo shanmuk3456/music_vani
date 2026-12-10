@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+drawable art_calm_liquid_motion_artwork
+drawable art_electric_energy_capsule
+drawable art_energetic_liquid_motion_artwork
+drawable art_happy_liquid_motion_artwork
+drawable art_intense_liquid_motion_artwork
+drawable art_melancholic_liquid_motion_artwork
+drawable art_midnight_thoughts_capsule
+drawable art_nocturne_in_violet
+drawable art_quiet_mornings_capsule
+drawable art_romantic_liquid_motion_artwork
+drawable art_solar_drift
+drawable art_velvet_pulse
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_launcher_monochrome
+drawable ic_vani_logo
+font space_grotesk_bold
+font space_grotesk_medium
+font space_grotesk_regular
+font space_grotesk_semibold
+font space_mono_bold
+font space_mono_regular
+font ubuntu_bold
+font ubuntu_medium
+font ubuntu_regular
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.VANI

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vani.music.ml.AudioIntelligenceTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-09T20:00:36.230Z" hostname="SHANMUK" time="0.169">
+  <properties/>
+  <testcase name="mood mapper classifies each of the six categories without energetic bias" classname="com.vani.music.ml.AudioIntelligenceTest" time="0.004"/>
+  <testcase name="intense action and epic tracks with energetic tag are not misclassified as energetic" classname="com.vani.music.ml.AudioIntelligenceTest" time="0.0"/>
+  <testcase name="mood mapper is deterministic and mel extractor handles short and 30s audio safely" classname="com.vani.music.ml.AudioIntelligenceTest" time="0.139"/>
+  <testcase name="melancholic vocal tracks with love and ballad tags are not misclassified as romantic" classname="com.vani.music.ml.AudioIntelligenceTest" time="0.001"/>
+  <testcase name="cinematic orchestral romantic tracks are not misclassified as intense and preserve secondary mood" classname="com.vani.music.ml.AudioIntelligenceTest" time="0.0"/>
+  <testcase name="mel spectrogram produces normalized 128x96 patches without saturation" classname="com.vani.music.ml.AudioIntelligenceTest" time="0.02"/>
+  <testcase name="ambiguous low-energy scores do not default to energetic" classname="com.vani.music.ml.AudioIntelligenceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

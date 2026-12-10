@@ -1,0 +1,4 @@
+#Thu Dec 10 01:32:49 IST 2026
+base.0=C\:\\music\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

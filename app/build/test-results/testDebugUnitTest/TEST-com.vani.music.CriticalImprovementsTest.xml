@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vani.music.CriticalImprovementsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-09T20:00:35.925Z" hostname="SHANMUK" time="0.052">
+  <properties/>
+  <testcase name="track entity defaults to not excluded" classname="com.vani.music.CriticalImprovementsTest" time="0.005"/>
+  <testcase name="manual mood override preserves original ai mood and reset restores it" classname="com.vani.music.CriticalImprovementsTest" time="0.012"/>
+  <testcase name="global live notch stays visible in background regardless of pause state" classname="com.vani.music.CriticalImprovementsTest" time="0.0"/>
+  <testcase name="live notch position uses cutout geometry without double-adding status bar" classname="com.vani.music.CriticalImprovementsTest" time="0.006"/>
+  <testcase name="global live notch hides when no active track and refreshes permission bridge" classname="com.vani.music.CriticalImprovementsTest" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
